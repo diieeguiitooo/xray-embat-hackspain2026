@@ -21,7 +21,6 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
-.claude/
 
 # Dataset del reto (646 MB descomprimido, fuera de git; invoices.csv y transactions.csv van por Git LFS).
 # Ver docs/reto-embat.md para su procedencia. Solo la carpeta data/ de la raíz: pipeline/data/ tiene sus propias reglas.
